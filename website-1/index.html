@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEXUS-POINT - High-velocity data analytics platform. Transform your data into actionable insights with cutting-edge visualization.">
+    <title>NEXUS-POINT | High-Velocity Data Analytics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-logo"><span class="logo-icon">◆</span><span class="logo-text">NEXUS<span class="logo-accent">-POINT</span></span></div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+                <li><a href="#integrations">Integrations</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-ghost">Sign In</button>
+                <button class="btn-primary">Get Started</button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#analytics">Analytics</a></li>
+            <li><a href="#integrations">Integrations</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+        </ul>
+        <div class="mobile-nav-actions">
+            <button class="btn-ghost">Sign In</button>
+            <button class="btn-primary">Get Started</button>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-bg"><canvas id="meshCanvas"></canvas><div class="atmospheric-overlay"></div></div>
+            <div class="hero-content">
+                <div class="hero-badge"><span class="pulse-dot"></span><span>Now with real-time streaming</span></div>
+                <h1 class="hero-title"><span class="title-line">Data Intelligence</span><span class="title-line accent">At Light Speed</span></h1>
+                <p class="hero-description">Transform petabytes into decisions. NEXUS-POINT's neural processing engine delivers insights 40x faster than traditional analytics platforms.</p>
+                <div class="hero-cta">
+                    <button class="btn-primary btn-large"><span>Start Free Trial</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+                    <button class="btn-glass btn-large"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M8 7l5 3-5 3V7z" fill="currentColor"/></svg><span>Watch Demo</span></button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item"><span class="stat-value" data-count="500">0</span><span class="stat-suffix">M+</span><span class="stat-label">Events/Second</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item"><span class="stat-value" data-count="99.9">0</span><span class="stat-suffix">%</span><span class="stat-label">Uptime SLA</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item"><span class="stat-value" data-count="2">0</span><span class="stat-suffix">ms</span><span class="stat-label">Query Latency</span></div>
+                </div>
+            </div>
+            <div class="data-sphere-container" id="dataSphereContainer">
+                <div class="data-sphere" id="dataSphere"><div class="sphere-rings"></div><div class="sphere-core"></div><div class="sphere-particles" id="sphereParticles"></div></div>
+            </div>
+            <div class="scroll-indicator"><span>Scroll to explore</span><div class="scroll-line"></div></div>
+        </section>
+
+        <section class="bento-section" id="features">
+            <div class="section-header"><span class="section-tag">CAPABILITIES</span><h2 class="section-title">Everything you need.<br><span class="accent">Nothing you don't.</span></h2></div>
+            <div class="bento-grid" id="bentoGrid"></div>
+        </section>
+
+        <section class="analytics-section" id="analytics">
+            <div class="section-header"><span class="section-tag">ANALYTICS</span><h2 class="section-title">See the invisible.<br><span class="accent">Act on the inevitable.</span></h2></div>
+            <div class="analytics-showcase" id="analyticsShowcase"></div>
+        </section>
+
+        <section class="integrations-section" id="integrations">
+            <div class="section-header"><span class="section-tag">INTEGRATIONS</span><h2 class="section-title">Connects to everything.<br><span class="accent">Disrupts nothing.</span></h2></div>
+            <div class="integrations-grid" id="integrationsGrid"></div>
+        </section>
+
+        <section class="pricing-section" id="pricing">
+            <div class="section-header"><span class="section-tag">PRICING</span><h2 class="section-title">Scale without surprise.<br><span class="accent">Grow without limits.</span></h2></div>
+            <div class="pricing-toggle"><span class="toggle-label active">Monthly</span><button class="toggle-switch" id="pricingToggle"><span class="toggle-thumb"></span></button><span class="toggle-label">Annual <span class="save-badge">Save 20%</span></span></div>
+            <div class="pricing-grid" id="pricingGrid"></div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-bg"></div>
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to accelerate your data?</h2>
+                <p class="cta-description">Join 2,000+ companies already transforming their analytics with NEXUS-POINT.</p>
+                <div class="cta-actions"><button class="btn-primary btn-large">Start Free Trial</button><button class="btn-ghost btn-large">Talk to Sales</button></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-icon">◆</span><span class="logo-text">NEXUS<span class="logo-accent">-POINT</span></span></div>
+                <p class="footer-tagline">High-velocity data analytics for modern enterprises.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col"><h4>Product</h4><ul><li><a href="#">Features</a></li><li><a href="#">Pricing</a></li></ul></div>
+                <div class="footer-col"><h4>Resources</h4><ul><li><a href="#">Documentation</a></li><li><a href="#">API</a></li></ul></div>
+                <div class="footer-col"><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="#">Careers</a></li></ul></div>
+            </div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 NEXUS-POINT. All rights reserved.</span><span class="footer-status"><span class="status-dot"></span>All systems operational</span></div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
