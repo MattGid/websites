@@ -14,6 +14,16 @@ A high-velocity data analytics platform landing page featuring:
 
 **Preview:** Open `website-1/index.html` in a browser or run a local server.
 
+### Website 2: SIMULATOR: Phase Dynamics
+**Path:** `/phase-dynamics`
+
+An interactive phase dynamics simulator featuring:
+- **Aesthetic:** Dieter Rams-inspired industrial design with neumorphic controls
+- **Features:** Real-time physics simulation, touch-friendly interface, responsive panels
+- **Tech:** React, TypeScript, Vite, Canvas 2D
+
+**Preview:** Requires `npm install` then `npm run dev` to run locally.
+
 ---
 
 ## Running Locally
